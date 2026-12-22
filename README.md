@@ -1,6 +1,6 @@
 # discrete-frequency-spectroscopy
 
-This repository contains the numerical implementation of the single-qubit sensing protocol described in [*Optimal Quantum Sensing Algorithms for Discrete-Frequency Spectroscopy*](https://arxiv.org/abs/2611.21560), together with the data and scripts used to generate the numerical figures.
+This repository contains the numerical implementation of the single-qubit sensing protocol described in [*Optimal Quantum Sensing Algorithms for Discrete-Frequency Spectroscopy*](https://arxiv.org/abs/2611.21560), together with the data and scripts used to generate the figures.
 
 ## Single-qubit protocol
 
